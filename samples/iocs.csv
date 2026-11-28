@@ -1,0 +1,7 @@
+type,value,description
+ip,91.92.240.15,Known C2 server (fake example)
+ip,185.220.101.5,Tor exit node used for brute force (fake example)
+domain,login-microsoft-verify.xyz,Phishing site imitating Microsoft login (fake example)
+domain,free-crack-downloads.top,Malware distribution site (fake example)
+sha256,3c6666f421e79f4c263d648e87969dc4119db287da45750309d5afc7ea4354a1,Fake trojan dropper used for this demo
+sha256,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,EICAR test file

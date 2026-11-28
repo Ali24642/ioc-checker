@@ -1,0 +1,9 @@
+2026-11-20 09:01:12 10.0.0.21 GET https://www.google.com/search?q=weather 200
+2026-11-20 09:03:40 10.0.0.34 GET https://outlook.office365.com/mail 200
+2026-11-20 09:15:02 10.0.0.21 GET http://login-microsoft-verify.xyz/office/auth.php 200
+2026-11-20 09:15:09 10.0.0.21 POST http://login-microsoft-verify.xyz/office/submit.php 302
+2026-11-20 10:42:55 10.0.0.57 GET https://github.com/ 200
+2026-11-20 11:20:31 10.0.0.57 CONNECT 91.92.240.15:443 200
+2026-11-20 11:20:45 10.0.0.57 CONNECT 91.92.240.15:443 200
+2026-11-20 13:05:10 10.0.0.34 GET http://free-crack-downloads.top/setup.exe 200
+2026-11-20 14:00:00 10.0.0.21 GET https://www.wikipedia.org/ 200
